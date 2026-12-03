@@ -1,0 +1,51 @@
+﻿RAHA — KULLANIM KOŞULLARI, KULLANILAN PARÇALAR VE KAYNAKLARI
+===========================================================
+
+Kullanım koşulları
+    Raha ücretsizdir: kişisel ya da iş amaçlı kullanabilir, kurulum paketini olduğu gibi
+    (değiştirmeden) başkalarıyla paylaşabilirsin.
+    Programın kaynak kodu, "Raha" adı, Moli karakteri ve logo Raha geliştiricisine aittir;
+    izinsiz değiştirilip başka bir ad ya da ürün olarak dağıtılamaz veya satılamaz.
+    Program "olduğu gibi" sunulur; hiçbir garanti verilmez, kullanımından doğabilecek
+    sonuçlardan geliştirici sorumlu tutulamaz.
+    Raha bir sağlık ya da tıbbi cihaz değildir. Su, hareket ve göz molası önerileri genel
+    bilgilerdir; sağlık sorunun varsa bir hekime danış.
+    Program internete bağlanmaz, veri toplamaz ve hiçbir yere göndermez. Ayarların yalnızca
+    bilgisayarında, %APPDATA%\SuKalkHatirlatici klasöründe durur.
+
+Terms of use (English)
+    Raha is free: you may use it for personal or work purposes and share the unmodified
+    installer package with others.
+    The source code, the name "Raha", the Moli character and the logo belong to the Raha developer;
+    they may not be modified and redistributed or sold under another name or as another product
+    without permission.
+    The software is provided "as is", without warranty of any kind.
+    Raha is not a medical device. Its water, movement and eye-break suggestions are general
+    information; if you have a health condition, consult a doctor.
+    The program does not connect to the internet and does not collect or send any data. Your settings
+    stay on your computer, in %APPDATA%\SuKalkHatirlatici.
+
+Program (kurulum/*.ps1, Kur.exe, Hatirlatici.exe)
+    Bu proje için yazıldı.
+
+Karakter (Moli) ve logo
+    Bu proje için kodla çizildi (kurulum/Hatirlatici.ps1, tasarim/logo/logo_ciz.ps1).
+    Bilinen bir çizgi film ya da oyun karakterine dayanmaz.
+
+Yazı tipi: Nunito (kurulum/yazi)
+    Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+    SIL Open Font License 1.1 — tam metni: kurulum/yazi/OFL.txt
+    Programla birlikte dağıtılabilir; yazı tipi tek başına satılamaz.
+
+Sesler (kurulum/sesler)
+    yumusak_zil.wav, su_damlasi.wav, kalimba.wav, ruzgar_cani.wav
+    Bu proje için kodla üretildi (tasarim/sesler/ses_uret.ps1); kayıt ya da örnek kullanılmadı.
+
+Çeviriler (kurulum/diller)
+    Türkçe dışındaki 10 dil henüz her dilde anadili konuşan biri tarafından kontrol edilmedi.
+    Tuhaf duran bir ifade görürsen bildirmen çok değerli.
+
+Su ihtiyacı ve öneri kaynakları
+    EFSA (Avrupa Gıda Güvenliği Otoritesi), 2010; Amerikan Oftalmoloji Akademisi (AAO);
+    Amerikan Optometri Derneği; Columbia Üniversitesi, Diaz ve ark., 2023 —
+    programdaki açıklamalarda kaynak olarak gösterilir.
