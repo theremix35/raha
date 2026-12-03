@@ -32,11 +32,11 @@ professional look, or a light theme for older PCs. Available in 11 languages.
 
 ## Download
 
-**[⬇ Raha 1.0.0](../../releases/latest)**: free, Windows 11, about 0.7 MB.
+**[⬇ Raha 1.0.1](../../releases/latest)**: free, Windows 11, about 0.7 MB.
 (I haven't tried it on Windows 10 yet. If you do, let me know how it goes.)
 
-1. Download `Raha-1.0.0.zip`, right-click it, **Extract All**.
-2. Double-click **Kur.exe** in the folder.
+1. Download `Raha-1.0.1.zip`, right-click it, **Extract All**.
+2. Double-click **Setup.exe** in the folder.
 3. If Windows says "Windows protected your PC", click **More info → Run anyway**.
    It shows up because the app isn't signed yet.
 4. Pick your language and theme, then **Install**.

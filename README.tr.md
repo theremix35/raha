@@ -31,11 +31,11 @@ ya da eski bilgisayarlar için hafif bir temaya geçebilirsin. 11 dili var.
 
 ## İndir
 
-**[⬇ Raha 1.0.0](../../releases/latest)**: ücretsiz, Windows 11, yaklaşık 0,7 MB.
+**[⬇ Raha 1.0.1](../../releases/latest)**: ücretsiz, Windows 11, yaklaşık 0,7 MB.
 (Windows 10'da henüz denemedim; denersen nasıl gittiğini yazarsan sevinirim.)
 
-1. `Raha-1.0.0.zip` dosyasını indir, sağ tıkla, **Tümünü ayıkla**.
-2. Klasördeki **Kur.exe**'ye çift tıkla.
+1. `Raha-1.0.1.zip` dosyasını indir, sağ tıkla, **Tümünü ayıkla**.
+2. Klasördeki **Setup.exe**'ye çift tıkla.
 3. Windows "Bilgisayarınız korundu" derse **Ek bilgi → Yine de çalıştır**.
    Program henüz imzalı olmadığı için bu uyarı çıkıyor.
 4. Dilini ve temanı seç, **Kur**.

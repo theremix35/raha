@@ -1,4 +1,4 @@
-﻿RAHA — KULLANIM KOŞULLARI, KULLANILAN PARÇALAR VE KAYNAKLARI
+RAHA — KULLANIM KOŞULLARI, KULLANILAN PARÇALAR VE KAYNAKLARI
 ===========================================================
 
 Kullanım koşulları
@@ -25,23 +25,23 @@ Terms of use (English)
     The program does not connect to the internet and does not collect or send any data. Your settings
     stay on your computer, in %APPDATA%\SuKalkHatirlatici.
 
-Program (kurulum/*.ps1, Kur.exe, Hatirlatici.exe)
+Program (files/*.ps1, Setup.exe, Hatirlatici.exe)
     Bu proje için yazıldı.
 
 Karakter (Moli) ve logo
-    Bu proje için kodla çizildi (kurulum/Hatirlatici.ps1, tasarim/logo/logo_ciz.ps1).
+    Bu proje için kodla çizildi (files/Hatirlatici.ps1).
     Bilinen bir çizgi film ya da oyun karakterine dayanmaz.
 
-Yazı tipi: Nunito (kurulum/yazi)
+Yazı tipi: Nunito (files/fonts)
     Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
-    SIL Open Font License 1.1 — tam metni: kurulum/yazi/OFL.txt
+    SIL Open Font License 1.1 — tam metni: files/fonts/OFL.txt
     Programla birlikte dağıtılabilir; yazı tipi tek başına satılamaz.
 
-Sesler (kurulum/sesler)
+Sesler (files/sounds)
     yumusak_zil.wav, su_damlasi.wav, kalimba.wav, ruzgar_cani.wav
-    Bu proje için kodla üretildi (tasarim/sesler/ses_uret.ps1); kayıt ya da örnek kullanılmadı.
+    Bu proje için kodla üretildi; kayıt ya da örnek kullanılmadı.
 
-Çeviriler (kurulum/diller)
+Çeviriler (files/languages)
     Türkçe dışındaki 10 dil henüz her dilde anadili konuşan biri tarafından kontrol edilmedi.
     Tuhaf duran bir ifade görürsen bildirmen çok değerli.
 
