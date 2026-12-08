@@ -1,4 +1,4 @@
-Pomodoro artık ekrana bakmadan da anlaşılıyor.
+﻿Pomodoro artık ekrana bakmadan da anlaşılıyor.
 
 - Mola başlarken ve biterken çalar saat sesi çalıyor ve Windows bildirimi geliyor. Toplantı, sunum ve susturmada ses yine çalmıyor.
 - Paneldeki Pomodoro çubuğu başlığa yapışık durmuyor.
@@ -14,4 +14,4 @@ You can now follow Pomodoro without looking at the screen.
 
 **Setup:** download `Raha-1.0.4.zip` → right-click, **Extract All** → **Setup.exe**. If Windows says "Windows protected your PC", click **More info → Run anyway** (the app isn't signed yet).
 
-SHA-256 (`Raha-1.0.4.zip`): `091ACB03952C8F3A86607F9902CA66682645FEF6780F9555B15A03E038650AA3`
+SHA-256 (`Raha-1.0.4.zip`): `1735DD3337D6A0A5FDCC0D02EDE5CD41727F43D428629F060DDF89FE3AEB5D22`
